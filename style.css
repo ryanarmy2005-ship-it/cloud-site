@@ -1,0 +1,33 @@
+body{
+    margin: 0;
+    background-color: #e7e5e8;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.hero{
+    background-color: #E9E0F0;
+    padding: 40px 20px;
+    margin: 30px;
+    border-radius: 15px;
+}
+.logo{
+    color: #59436D;
+    font-size: 55px;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+.title-box p {
+    color: #806494;
+    font-size: 18px;
+    margin: 0;
+
+}
+.book img{
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+}
